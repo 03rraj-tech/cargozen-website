@@ -19,7 +19,7 @@ nav{display:flex;align-items:center;gap:23px;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;font-size:14px}
 nav a:hover{color:var(--orange)}
 nav .nav-cta{background:var(--orange);color:var(--navy);padding:9px 15px;border-radius:5px;font-weight:700}
-.hero{background:linear-gradient(90deg,rgba(16,30,54,.78) 0%,rgba(16,30,54,.48) 48%,rgba(16,30,54,.18) 100%),url('https://images.unsplash.com/photo-1769144256181-698b8f807066?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=85&w=3000') center 48%/cover no-repeat;color:#fff;padding:105px 8% 95px;min-height:520px;display:flex;align-items:center}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#101e36;color:#fff;padding:105px 8% 95px;min-height:520px;display:flex;align-items:center}.hero-slides{position:absolute;inset:0;z-index:-2}.hero-slide{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat;opacity:0;animation:heroFade 21s infinite;transform:scale(1.025)}.hero-slide:nth-child(1){background-image:url('https://images.unsplash.com/photo-1769144256181-698b8f807066?auto=format&fit=crop&fm=jpg&q=85&w=2400');animation-delay:0s}.hero-slide:nth-child(2){background-image:url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=2400&q=85');animation-delay:7s}.hero-slide:nth-child(3){background-image:url('https://images.pexels.com/photos/30115463/pexels-photo-30115463/free-photo-of-cargo-ship-with-containers-in-shipping-port.jpeg?auto=compress&dpr=1&h=1600&w=2400');animation-delay:14s}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,22,42,.82) 0%,rgba(10,22,42,.58) 52%,rgba(10,22,42,.28) 100%)}@keyframes heroFade{0%,4%{opacity:0}10%,31%{opacity:1}38%,100%{opacity:0}}.hero-inner{position:relative;z-index:1}
 .hero-inner{max-width:850px}
 .eyebrow{color:var(--orange);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:15px}
 .hero h1{font-size:clamp(38px,5.5vw,62px);max-width:800px;line-height:1.1;letter-spacing:-1.5px}
@@ -69,7 +69,7 @@ form button{width:100%;cursor:pointer;font:inherit}
 footer{background:#0b1527;color:#b7c2d1;text-align:center;padding:25px 7%;font-size:13px}
 footer a{color:#fff;text-decoration:none}
 footer .tagline{margin-top:5px;color:#91a0b5}
-@media(max-width:700px){
+@media(prefers-reduced-motion:reduce){.hero-slide{animation:none;opacity:0}.hero-slide:first-child{opacity:1}}\n@media(max-width:700px){
  header{flex-direction:column;align-items:flex-start;padding:17px 6%}
  nav{gap:13px}
  nav a{font-size:13px}
@@ -91,6 +91,7 @@ footer .tagline{margin-top:5px;color:#91a0b5}
 
 <main>
 <div class="hero" id="home">
+  <div class="hero-slides" aria-hidden="true"><div class="hero-slide"></div><div class="hero-slide"></div><div class="hero-slide"></div></div>
   <div class="hero-inner">
     <div class="eyebrow">CargoZen Logistics · India</div>
     <h1>Smarter Logistics.<br><span>Stronger Supply Chains.</span></h1>
