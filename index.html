@@ -19,7 +19,7 @@ nav{display:flex;align-items:center;gap:23px;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;font-size:14px}
 nav a:hover{color:var(--orange)}
 nav .nav-cta{background:var(--orange);color:var(--navy);padding:9px 15px;border-radius:5px;font-weight:700}
-.hero{background:linear-gradient(115deg,rgba(16,30,54,.98),rgba(32,60,96,.94));color:#fff;padding:105px 8% 95px;min-height:480px;display:flex;align-items:center}
+.hero{background:linear-gradient(90deg,rgba(16,30,54,.94) 0%,rgba(16,30,54,.76) 55%,rgba(16,30,54,.35) 100%),url('https://images.unsplash.com/photo-1563380362065-5a92d7d1c3a8?auto=format&fit=crop&fm=jpg&q=80&w=1800') center/cover no-repeat;color:#fff;padding:105px 8% 95px;min-height:520px;display:flex;align-items:center}
 .hero-inner{max-width:850px}
 .eyebrow{color:var(--orange);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:15px}
 .hero h1{font-size:clamp(38px,5.5vw,62px);max-width:800px;line-height:1.1;letter-spacing:-1.5px}
@@ -41,7 +41,7 @@ section{padding:76px 8%}
 .service .symbol{font-size:27px;margin-bottom:10px}
 .service h3{margin-bottom:9px;color:#142746;font-size:19px}
 .service p{color:var(--muted);font-size:14px}
-.industries{background:var(--pale)}
+.visuals{background:#fff}.visual-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.visual-card{overflow:hidden;border-radius:10px;background:var(--pale);border:1px solid #e5ebf3}.visual-card img{display:block;width:100%;height:220px;object-fit:cover}.visual-card div{padding:20px}.visual-card h3{color:var(--navy);margin-bottom:7px}.visual-card p{font-size:14px;color:var(--muted)}.industries{background:var(--pale)}
 .industry-list{display:flex;flex-wrap:wrap;justify-content:center;gap:13px}
 .industry-list span{background:#fff;border:1px solid #e2e8f0;padding:12px 19px;border-radius:25px;font-weight:700;color:var(--navy2);font-size:14px}
 .process-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
@@ -73,7 +73,7 @@ footer .tagline{margin-top:5px;color:#91a0b5}
  nav a{font-size:13px}
  .hero{padding:75px 7%;min-height:0}
  section{padding:58px 7%}
- .quote-wrap{grid-template-columns:1fr}
+ .quote-wrap{grid-template-columns:1fr}.visual-grid{grid-template-columns:1fr}.visual-card img{height:210px}
 }
 @media(max-width:420px){nav{gap:10px}nav a{font-size:12px}.actions .btn{width:100%;text-align:center}}
 </style>
@@ -118,6 +118,16 @@ footer .tagline{margin-top:5px;color:#91a0b5}
     <article class="service"><div class="symbol" aria-hidden="true">📍</div><h3>Distribution Support</h3><p>Coordination for business distribution and delivery requirements based on location and cargo needs.</p></article>
     <article class="service"><div class="symbol" aria-hidden="true">🏢</div><h3>Warehousing Coordination</h3><p>Assistance in identifying potential warehousing options to match business storage requirements.</p></article>
   </div>
+</section>
+
+<section class="visuals" aria-label="CargoZen logistics capabilities">
+  <div class="section-title"><h2>Moving Cargo. Connecting Businesses.</h2><p>Logistics coordination across road freight, warehousing and supply-chain networks.</p></div>
+  <div class="visual-grid">
+    <article class="visual-card"><img src="https://images.unsplash.com/photo-1563380362065-5a92d7d1c3a8?auto=format&fit=crop&fm=jpg&q=80&w=1000" alt="Freight truck travelling on a highway" loading="lazy"><div><h3>Road Freight</h3><p>FTL and PTL transportation coordination for domestic cargo movement.</p></div></article>
+    <article class="visual-card"><img src="https://unsplash.com/photos/28b8xlTT5t4/download?force=true" alt="Warehouse aisle with forklift and stored goods" loading="lazy"><div><h3>Warehousing</h3><p>Coordination support for storage, handling and distribution requirements.</p></div></article>
+    <article class="visual-card"><img src="https://images.unsplash.com/photo-1758146296671-0e46a91739a8?auto=format&fit=crop&fm=jpg&q=80&w=1000" alt="Shipping containers at a port" loading="lazy"><div><h3>Supply Chain</h3><p>Connecting transport and logistics partners to support business movement.</p></div></article>
+  </div>
+  <p style="text-align:center;font-size:11px;color:#64748b;margin-top:18px">Photography: Unsplash contributors · <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a></p>
 </section>
 
 <section id="industries" class="industries">
