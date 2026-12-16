@@ -50,7 +50,7 @@ section{padding:76px 8%}
 .process-item{padding:22px;border-left:3px solid var(--orange);background:#fff}
 .process-item strong{display:block;color:var(--navy);font-size:17px;margin-bottom:6px}
 .process-item p{font-size:14px;color:var(--muted)}
-.quote{background:#fff}
+.partners{background:#f4f7fb}.partner-wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;max-width:1100px;margin:auto}.partner-photo{width:100%;height:390px;object-fit:cover;border-radius:12px;box-shadow:0 12px 30px rgba(16,30,54,.12)}.partner-copy h2{font-size:clamp(28px,3vw,38px);line-height:1.15;color:var(--navy);margin-bottom:14px}.partner-copy>p{color:var(--muted);margin-bottom:18px}.partner-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:20px 0 25px}.partner-list span{font-size:14px;color:#263b58}.partner-list span:before{content:"✓";color:#e77b22;font-weight:800;margin-right:8px}.partner-note{font-size:12px;color:#64748b;margin-top:13px}.quote{background:#fff}
 .quote-wrap{max-width:900px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
 .quote-copy h2{font-size:32px;line-height:1.2;color:var(--navy)}
 .quote-copy p{color:var(--muted);margin-top:15px}
@@ -75,7 +75,7 @@ footer .tagline{margin-top:5px;color:#91a0b5}
  nav a{font-size:13px}
  .hero{padding:75px 7%;min-height:0}
  section{padding:58px 7%}
- .quote-wrap{grid-template-columns:1fr}.visual-grid{grid-template-columns:1fr}.visual-card img{height:210px}.freight-types{grid-template-columns:1fr}.freight-type img{height:220px}
+ .quote-wrap{grid-template-columns:1fr}.partner-wrap{grid-template-columns:1fr}.partner-photo{height:250px}.partner-list{grid-template-columns:1fr 1fr}.visual-grid{grid-template-columns:1fr}.visual-card img{height:210px}.freight-types{grid-template-columns:1fr}.freight-type img{height:220px}
 }
 @media(max-width:420px){nav{gap:10px}nav a{font-size:12px}.actions .btn{width:100%;text-align:center}}
 </style>
@@ -84,7 +84,7 @@ footer .tagline{margin-top:5px;color:#91a0b5}
 <header>
   <a class="logo" href="#home" aria-label="CargoZen Logistics home">Cargo<span>Zen</span></a>
   <nav aria-label="Main navigation">
-    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Contact</a>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#partners">Partners</a><a href="#contact">Contact</a>
     <a class="nav-cta" href="#quote">Get a Quote</a>
   </nav>
 </header>
@@ -149,6 +149,32 @@ footer .tagline{margin-top:5px;color:#91a0b5}
     <div class="process-item"><strong>01 · Share your requirement</strong><p>Tell us your pickup, delivery, cargo and timing details.</p></div>
     <div class="process-item"><strong>02 · Discuss the options</strong><p>We review the requirement and discuss suitable coordination options.</p></div>
     <div class="process-item"><strong>03 · Coordinate the movement</strong><p>Subject to agreed scope and partner availability, we help coordinate the next steps.</p></div>
+  </div>
+</section>
+
+
+<section id="partners" class="partners">
+  <div class="partner-wrap">
+    <img class="partner-photo" src="https://images.pexels.com/photos/ truck-fleet/pexels-photo- truck-fleet.jpeg" alt="Commercial freight trucks and transportation fleet" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1586191582151-f73872dfdow?auto=format&fit=crop&w=1400&q=85'">
+    <div class="partner-copy">
+      <div class="eyebrow">Grow with our network</div>
+      <h2>Become a CargoZen Transportation Partner</h2>
+      <p>Are you a truck owner, fleet operator or transport company? Connect with CargoZen to explore freight opportunities and build a long-term business relationship.</p>
+      <div class="partner-list">
+        <span>Individual truck owners</span>
+        <span>Fleet owners</span>
+        <span>Transport companies</span>
+        <span>FTL &amp; PTL operators</span>
+        <span>Regional transporters</span>
+        <span>Warehousing partners</span>
+      </div>
+      <p>Share your vehicle types, fleet capacity, operating routes and contact details. Our team can review your profile and discuss relevant requirements, subject to customer demand, partner suitability and agreed terms.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:cargozenlogisticsmgmt@gmail.com?subject=CargoZen%20Transportation%20Partnership&body=Hello%20CargoZen%2C%0A%0AI%20am%20interested%20in%20registering%20as%20a%20transportation%20partner.%0A%0ABusiness%20Name%3A%0AContact%20Person%3A%0APhone%3A%0ABase%20Location%3A%0AVehicle%20Types%20and%20Fleet%20Capacity%3A%0AOperating%20Routes%3A%0A">Register as a Partner</a>
+        <a class="btn btn-outline" style="color:var(--navy);border-color:#9aa9bb" href="https://wa.me/919650065469?text=Hello%20CargoZen%2C%20I%20am%20interested%20in%20becoming%20a%20transportation%20partner." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+      <p class="partner-note">Partner registration is an expression of interest and does not guarantee freight allocation or minimum business volumes. All engagements are subject to verification and mutually agreed terms.</p>
+    </div>
   </div>
 </section>
 
