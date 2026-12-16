@@ -41,6 +41,7 @@ section{padding:76px 8%}
 .service .symbol{font-size:27px;margin-bottom:10px}
 .service h3{margin-bottom:9px;color:#142746;font-size:19px}
 .service p{color:var(--muted);font-size:14px}
+.freight-types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}.freight-type{overflow:hidden;border:1px solid #e5ebf3;border-radius:10px;background:#fff;box-shadow:0 8px 24px rgba(16,30,54,.06)}.freight-type img{display:block;width:100%;height:260px;object-fit:cover}.freight-type-content{padding:22px}.freight-type h3{color:var(--navy);font-size:22px;margin-bottom:7px}.freight-type p{color:var(--muted);font-size:14px}.freight-type .tag{display:inline-block;color:#9a4c0b;background:#fff0df;border-radius:20px;padding:4px 10px;font-size:11px;font-weight:800;letter-spacing:.6px;margin-bottom:9px}
 .visuals{background:#fff}.visual-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.visual-card{overflow:hidden;border-radius:10px;background:var(--pale);border:1px solid #e5ebf3}.visual-card img{display:block;width:100%;height:220px;object-fit:cover}.visual-card div{padding:20px}.visual-card h3{color:var(--navy);margin-bottom:7px}.visual-card p{font-size:14px;color:var(--muted)}.industries{background:var(--pale)}
 .industry-list{display:flex;flex-wrap:wrap;justify-content:center;gap:13px}
 .industry-list span{background:#fff;border:1px solid #e2e8f0;padding:12px 19px;border-radius:25px;font-weight:700;color:var(--navy2);font-size:14px}
@@ -73,7 +74,7 @@ footer .tagline{margin-top:5px;color:#91a0b5}
  nav a{font-size:13px}
  .hero{padding:75px 7%;min-height:0}
  section{padding:58px 7%}
- .quote-wrap{grid-template-columns:1fr}.visual-grid{grid-template-columns:1fr}.visual-card img{height:210px}
+ .quote-wrap{grid-template-columns:1fr}.visual-grid{grid-template-columns:1fr}.visual-card img{height:210px}.freight-types{grid-template-columns:1fr}.freight-type img{height:220px}
 }
 @media(max-width:420px){nav{gap:10px}nav a{font-size:12px}.actions .btn{width:100%;text-align:center}}
 </style>
@@ -117,6 +118,10 @@ footer .tagline{margin-top:5px;color:#91a0b5}
     <article class="service"><div class="symbol" aria-hidden="true">🔗</div><h3>Supply Chain Coordination</h3><p>Support with logistics communication and coordination across the movement of goods.</p></article>
     <article class="service"><div class="symbol" aria-hidden="true">📍</div><h3>Distribution Support</h3><p>Coordination for business distribution and delivery requirements based on location and cargo needs.</p></article>
     <article class="service"><div class="symbol" aria-hidden="true">🏢</div><h3>Warehousing Coordination</h3><p>Assistance in identifying potential warehousing options to match business storage requirements.</p></article>
+  </div>
+  <div class="freight-types" aria-label="Full Truck Load and Part Truck Load services">
+    <article class="freight-type"><img src="https://images.pexels.com/photos/15595843/pexels-photo-15595843.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Heavy freight truck transporting cargo along a highway" loading="lazy"><div class="freight-type-content"><span class="tag">DEDICATED VEHICLE</span><h3>FTL – Full Truck Load</h3><p>A dedicated vehicle arranged for a single customer's shipment when the cargo needs the full truck or a dedicated movement.</p></div></article>
+    <article class="freight-type"><img src="https://images.pexels.com/photos/34585120/pexels-photo-34585120.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Forklift loading a palletised freight consignment onto a truck" loading="lazy"><div class="freight-type-content"><span class="tag">CONSOLIDATED FREIGHT</span><h3>PTL – Part Truck Load</h3><p>Smaller consignments can be consolidated with other compatible shipments, so customers pay for the space their cargo needs.</p></div></article>
   </div>
 </section>
 
