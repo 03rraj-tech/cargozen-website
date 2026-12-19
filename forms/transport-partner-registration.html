@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101e36">
+  <meta name="description" content="Register as a transport partner with CargoZen Logistics. Share your fleet, vehicle types and service locations.">
+  <title>Transport Partner Registration | CargoZen Logistics</title>
+  <style>
+    :root{--navy:#101e36;--navy2:#203c60;--orange:#f28b32;--ink:#17243b;--muted:#64748b;--line:#dbe3ed}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#f7f9fc}
+    a{color:inherit}
+    .topbar{background:var(--navy);color:#fff;padding:17px max(6%,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .logo{font-size:25px;font-weight:800;letter-spacing:-.7px;text-decoration:none}.logo span{color:var(--orange)}
+    .back{font-size:14px;color:#e4ebf4;text-decoration:none}.back:hover{color:var(--orange)}
+    main{max-width:1000px;margin:0 auto;padding:48px 22px 70px}
+    .intro{max-width:720px;margin:0 auto 28px;text-align:center}
+    .eyebrow{color:#b65e16;font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+    h1{color:var(--navy);font-size:clamp(30px,5vw,42px);line-height:1.15;margin:9px 0 12px}
+    .intro p{color:var(--muted);margin:0;font-size:16px}
+    .form-card{background:#fff;border:1px solid #e4eaf2;border-radius:14px;box-shadow:0 12px 34px rgba(16,30,54,.07);overflow:hidden}
+    .form-head{padding:20px 28px;background:#fbfcfe;border-bottom:1px solid #e8edf4;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .form-head strong{color:var(--navy);font-size:15px}.required-note{font-size:12px;color:var(--muted)}
+    form{padding:28px}
+    fieldset{border:0;padding:0;margin:0 0 27px}
+    legend{width:100%;font-size:17px;font-weight:800;color:var(--navy);padding:0 0 13px;margin-bottom:17px;border-bottom:1px solid #edf1f6}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 20px}
+    .field{min-width:0}.full{grid-column:1/-1}
+    label,.group-label{display:block;font-size:13px;font-weight:700;color:#263b58;margin-bottom:6px}
+    .optional{font-weight:400;color:var(--muted)}
+    input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:6px;padding:12px 13px;font:inherit;font-size:14px;color:var(--ink);background:#fff;min-height:46px}
+    input:focus,select:focus,textarea:focus{outline:3px solid rgba(242,139,50,.2);border-color:var(--orange)}
+    textarea{min-height:104px;resize:vertical}
+    .hint{font-size:11px;color:var(--muted);margin-top:5px}
+    .checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+    .check{display:flex;align-items:flex-start;gap:9px;font-size:13px;color:#33445c}
+    .check input{width:17px;min-height:17px;height:17px;margin:2px 0 0;accent-color:var(--navy);flex:0 0 auto}
+    .consent{display:flex;align-items:flex-start;gap:10px;padding:15px;background:#f7f9fc;border:1px solid #e8edf4;border-radius:7px;font-size:12px;color:#526176}
+    .consent input{width:17px;min-height:17px;height:17px;margin:2px 0 0;accent-color:var(--navy);flex:0 0 auto}
+    .submit-row{margin-top:22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+    button{border:0;border-radius:6px;background:var(--orange);color:var(--navy);padding:13px 22px;font-size:14px;font-weight:800;cursor:pointer}
+    button:hover{filter:brightness(1.04);transform:translateY(-1px)}
+    .preview-note{font-size:12px;color:var(--muted);max-width:450px}
+    .notice{display:none;margin:0 28px 28px;padding:14px 16px;border-radius:7px;background:#fff6e9;border:1px solid #f5d5ad;color:#70400f;font-size:13px}
+    .notice.show{display:block}
+    .contact{margin:24px auto 0;text-align:center;color:var(--muted);font-size:13px}
+    .contact a{color:var(--navy2);font-weight:700;text-decoration:none}
+    footer{background:#0b1527;color:#b7c2d1;text-align:center;padding:22px;font-size:12px}
+    footer a{color:#fff;text-decoration:none}
+    @media(max-width:640px){main{padding:34px 14px 48px}.topbar{padding:15px 5%}.form-head{padding:17px 18px}form{padding:22px 18px}.grid{grid-template-columns:1fr}.full{grid-column:auto}.checks{grid-template-columns:1fr}.notice{margin:0 18px 22px}.submit-row{align-items:flex-start;flex-direction:column}.submit-row button{width:100%}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="../index.html" aria-label="CargoZen Logistics home">Cargo<span>Zen</span></a>
+    <a class="back" href="../index.html">← Back to CargoZen</a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div class="eyebrow">Transport partner registration</div>
+      <h1>Partner with CargoZen. Grow your business.</h1>
+      <p>Tell us about your transport business, fleet and operating locations. We work with independent transporters and logistics providers to coordinate reliable freight movement across India.</p>
+    </section>
+    <section class="form-card" aria-label="Transport partner registration form">
+      <div class="form-head">
+        <strong>Transport partner information</strong>
+        <span class="required-note">* Required fields</span>
+      </div>
+      <form id="partnerForm">
+        <fieldset>
+          <legend>01 · Business details</legend>
+          <div class="grid">
+            <div class="field">
+              <label for="companyName">Company / business name *</label>
+              <input id="companyName" name="companyName" autocomplete="organization" required maxlength="120" placeholder="Business or trading name">
+            </div>
+            <div class="field">
+              <label for="partnerType">Partner type *</label>
+              <select id="partnerType" name="partnerType" required>
+                <option value="">Select partner type</option>
+                <option>Fleet owner</option><option>Transport company</option><option>Truck owner-operator</option><option>Broker / transport coordinator</option><option>物流 / logistics service provider</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="gstin">GSTIN <span class="optional">(optional)</span></label>
+              <input id="gstin" name="gstin" maxlength="15" autocomplete="off" placeholder="15-character GSTIN, if available">
+            </div>
+            <div class="field">
+              <label for="website">Company website <span class="optional">(optional)</span></label>
+              <input id="website" name="website" type="url" maxlength="200" placeholder="https://">
+            </div>
+            <div class="field full">
+              <label for="address">Registered / business address <span class="optional">(optional)</span></label>
+              <textarea id="address" name="address" maxlength="500" placeholder="Business address"></textarea>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>02 · Primary contact</legend>
+          <div class="grid">
+            <div class="field">
+              <label for="contactName">Contact person name *</label>
+              <input id="contactName" name="contactName" autocomplete="name" required maxlength="100" placeholder="Full name">
+            </div>
+            <div class="field">
+              <label for="designation">Designation <span class="optional">(optional)</span></label>
+              <input id="designation" name="designation" maxlength="80" placeholder="Owner / Operations Manager">
+            </div>
+            <div class="field">
+              <label for="email">Business email *</label>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="160" placeholder="name@company.com">
+            </div>
+            <div class="field">
+              <label for="phone">Contact number *</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="20" placeholder="+91">
+            </div>
+            <div class="field">
+              <label for="whatsapp">WhatsApp number <span class="optional">(optional)</span></label>
+              <input id="whatsapp" name="whatsapp" type="tel" maxlength="20" placeholder="+91">
+            </div>
+            <div class="field">
+              <label for="baseCity">Base city *</label>
+              <input id="baseCity" name="baseCity" required maxlength="80" placeholder="City">
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>03 · Fleet and vehicle availability</legend>
+          <div class="grid">
+            <div class="field">
+              <label for="fleetSize">Number of vehicles available *</label>
+              <select id="fleetSize" name="fleetSize" required>
+                <option value="">Select fleet size</option>
+                <option>1 vehicle</option><option>2–5 vehicles</option><option>6–20 vehicles</option><option>21–50 vehicles</option><option>More than 50 vehicles</option><option>Arrange vehicles through network</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="vehicleOwnership">Vehicle arrangement *</label>
+              <select id="vehicleOwnership" name="vehicleOwnership" required>
+                <option value="">Select arrangement</option>
+                <option>Own fleet</option><option>Attached / market vehicles</option><option>Both owned and attached</option>
+              </select>
+            </div>
+            <div class="field full">
+              <span class="group-label">Vehicle types available</span>
+              <div class="checks">
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="Tata Ace / mini truck"> Tata Ace / mini truck</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="Pickup"> Pickup</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="14 ft"> 14 ft</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="17 ft / 19 ft"> 17 ft / 19 ft</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="22 ft / 24 ft"> 22 ft / 24 ft</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="32 ft single axle"> 32 ft single axle</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="32 ft multi axle"> 32 ft multi axle</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="Trailer / container"> Trailer / container</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="Refrigerated vehicle"> Refrigerated vehicle</label>
+                <label class="check"><input type="checkbox" name="vehicleTypes" value="Other"> Other</label>
+              </div>
+            </div>
+            <div class="field full">
+              <label for="specialVehicles">Other vehicle details <span class="optional">(optional)</span></label>
+              <input id="specialVehicles" name="specialVehicles" maxlength="200" placeholder="Vehicle capacity, body type or special equipment">
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>04 · Service coverage and capabilities</legend>
+          <div class="grid">
+            <div class="field full">
+              <span class="group-label">Services offered</span>
+              <div class="checks">
+                <label class="check"><input type="checkbox" name="services" value="FTL"> Full Truck Load (FTL)</label>
+                <label class="check"><input type="checkbox" name="services" value="PTL"> Part Truck Load (PTL)</label>
+                <label class="check"><input type="checkbox" name="services" value="Dedicated vehicles"> Dedicated vehicles</label>
+                <label class="check"><input type="checkbox" name="services" value="Express / urgent loads"> Express / urgent loads</label>
+                <label class="check"><input type="checkbox" name="services" value="Warehousing"> Warehousing</label>
+                <label class="check"><input type="checkbox" name="services" value="Last-mile delivery"> Last-mile delivery</label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="coverage">Operating coverage *</label>
+              <select id="coverage" name="coverage" required>
+                <option value="">Select coverage</option>
+                <option>Local / city</option><option>Within state</option><option>Regional / multiple states</option><option>Pan-India</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="lanes">Regular routes / service areas *</label>
+              <input id="lanes" name="lanes" required maxlength="300" placeholder="e.g. Delhi–Jaipur, NCR–Mumbai">
+            </div>
+            <div class="field">
+              <label for="availability">Vehicle availability <span class="optional">(optional)</span></label>
+              <select id="availability" name="availability">
+                <option value="">Select availability</option>
+                <option>Daily availability</option><option>On request</option><option>Scheduled / fixed routes</option><option>Seasonal availability</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tracking">Tracking support <span class="optional">(optional)</span></label>
+              <select id="tracking" name="tracking">
+                <option value="">Select option</option>
+                <option>Live GPS tracking</option><option>Driver phone updates</option><option>Both</option><option>Not currently available</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="notes">Additional information <span class="optional">(optional)</span></label>
+              <textarea id="notes" name="notes" maxlength="1200" placeholder="Share your operating strengths, vehicle capacities, preferred routes or other relevant details."></textarea>
+            </div>
+          </div>
+        </fieldset>
+        <label class="consent" for="consent">
+          <input id="consent" name="consent" type="checkbox" required>
+          <span>I confirm that the information provided is accurate and agree that CargoZen Logistics may contact me regarding transport partnership opportunities. *</span>
+        </label>
+        <div class="submit-row">
+          <button type="submit">Preview registration</button>
+          <span class="preview-note">Preview only — this page is not connected to the live database yet. Your details will not be submitted or stored.</span>
+        </div>
+      </form>
+      <div id="previewNotice" class="notice" role="status" aria-live="polite"></div>
+    </section>
+    <p class="contact">Need assistance? <a href="mailto:cargozenlogisticsmgmt@gmail.com">Email CargoZen</a> · <a href="https://wa.me/919650065469" target="_blank" rel="noopener noreferrer">WhatsApp +91 96500 65469</a></p>
+  </main>
+  <footer><p>© <span id="year"></span> CargoZen Logistics · Moving Business Forward</p></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('partnerForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const notice = document.getElementById('previewNotice');
+      notice.textContent = 'The transport partner form is ready for review, but registration is not live yet. Nothing has been sent or saved. Please contact CargoZen by email or WhatsApp until the secure CRM connection is enabled.';
+      notice.classList.add('show');
+      notice.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  </script>
+</body>
+</html>
