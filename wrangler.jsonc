@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.pages.dev/wrangler.json",
+  "name": "cargozen-customer-preview",
+  "compatibility_date": "2026-12-20",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
