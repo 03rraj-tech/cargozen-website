@@ -197,14 +197,48 @@
   </footer>
 
   <script>
+
     document.getElementById('year').textContent = new Date().getFullYear();
-    document.getElementById('customerForm').addEventListener('submit', function (event) {
+    const form = document.getElementById('customerForm');
+    const submitButton = form.querySelector('button[type="submit"]');
+    const notice = document.getElementById('previewNotice');
+    form.addEventListener('submit', async function (event) {
       event.preventDefault();
-      const notice = document.getElementById('previewNotice');
-      notice.textContent = 'The form layout is ready for review, but registration is not live yet. Nothing has been sent or saved. Please contact CargoZen by email or WhatsApp until the secure Supabase connection is enabled.';
-      notice.classList.add('show');
-      notice.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      if (!form.reportValidity()) return;
+      const originalLabel = submitButton.textContent;
+      submitButton.disabled = true;
+      submitButton.textContent = 'Submitting…';
+      notice.classList.remove('show');
+      const payload = {};
+      for (const [key, value] of new FormData(form).entries()) {
+        if (Object.prototype.hasOwnProperty.call(payload, key)) {
+          payload[key] = Array.isArray(payload[key]) ? [...payload[key], value] : [payload[key], value];
+        } else {
+          payload[key] = value;
+        }
+      }
+      try {
+        const response = await fetch('https://fmwkqzbihrirrehanvke.supabase.co/functions/v1/cargozen-form-submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ form_type: 'customer', payload })
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || 'Submission failed. Please try again.');
+        notice.textContent = 'Thank you! Your registration has been received by CargoZen. Our team will review your details and contact you.';
+        notice.style.background = '#ecfdf3';
+        notice.style.borderColor = '#a7f3d0';
+        notice.style.color = '#166534';
+        notice.classList.add('show');
+        form.reset();
+      } catch (error) {
+        notice.textContent = 'We could not submit your registration right now. Please try again, or contact cargozenlogisticsmgmt@gmail.com / WhatsApp +91 96500 65469.';
+        notice.classList.add('show');
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = originalLabel;
+        notice.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
     });
-  </script>
-</body>
+  </script></body>
 </html>
